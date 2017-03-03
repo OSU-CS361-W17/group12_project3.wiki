@@ -1,1 +1,1 @@
-![sequence diagram](http://imgur.com/UehdD26)
+<blockquote class="imgur-embed-pub" lang="en" data-id="UehdD26"><a href="//imgur.com/UehdD26"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
