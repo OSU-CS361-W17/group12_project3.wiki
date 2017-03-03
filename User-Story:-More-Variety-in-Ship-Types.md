@@ -6,7 +6,7 @@
 
 We'll create two new types of ships: civilian and stealthy military. The civilian ships, clipper and dinghy, will have the class property that they only take one hit to sink. The stealthy military ships, submarine and battleship, will never count towards detected ships in a scan.
 
-Cruiser and destroyer ship types will be removed.
+Cruiser and destroyer ship types will be removed.  
 Clipper will have a length of 3 and dinghy will have a length of 1.
 
 #Confirmation  
